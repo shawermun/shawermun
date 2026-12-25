@@ -1,6 +1,6 @@
-### Привет, я Артём 👋
+### Здарова, я Артём 👋
 
-Fullstack-разработчик. Разрабатываю веб-сервисы, запускаю Telegram-ботов и собираю умную автоматизацию с ИИ-агентами под реальные задачи бизнеса.
+Сделаю Вам все, что угодно, диктуй задание в лс.
 
 - **Frontend & Web:** TypeScript, React, Next.js, Tailwind CSS
 - **Backend & AI:** Python, FastAPI, LangGraph, PostgreSQL / Supabase
